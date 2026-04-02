@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-gray-800 bg-gray-50 font-sans tracking-tight;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  .bg-med-pattern {
+    /* Subtle geometric overlay or just a calm colored fall back */
+    background: linear-gradient(135deg, rgba(240, 249, 255, 0.95), rgba(224, 242, 254, 0.9)), url('https://images.unsplash.com/photo-1538108149393-cebb47ac1136?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+  }
+
+  .glass-card {
+    @apply bg-white/95 backdrop-blur-md shadow-soft rounded-2xl border border-white/40;
+  }
+}
+
+/* Custom scrollbar for sleeker UI */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1; 
+}
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1; 
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8; 
+}
